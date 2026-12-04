@@ -1,3 +1,5 @@
+{-# OPTIONS_GHC -Wno-x-partial -Wno-unrecognised-warning-flags #-}
+
 import Data.List (sort, sortOn, group)
 import Data.Ord (Down(..))
 
